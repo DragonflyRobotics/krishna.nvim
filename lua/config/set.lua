@@ -1,4 +1,5 @@
 vim.opt.showmode = false
+vim.opt.guifont = "Cascadia Code NF:h12"
 
 vim.opt.tabstop = 4
 vim.opt.shiftwidth = 4
